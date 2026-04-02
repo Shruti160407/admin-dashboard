@@ -61,13 +61,7 @@ Create a new user
 Login using registered credentials
 Dashboard will load with analytics
 Navigate to Users page to view all users
-🔑 Test Credentials (Optional)
 
-You can also use:
-
-Email: admin@smartwinnr.com
-
-Password: 123456
 
 ## 📸 Screenshots
 
